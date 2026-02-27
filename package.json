@@ -1,0 +1,12 @@
+{
+  "name": "express",
+  "version": "1.0.0",
+  "description": "Express.js notes",
+  "license": "ISC",
+  "author": "yaz10",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "console.log(\"server started\");"
+  }
+}
